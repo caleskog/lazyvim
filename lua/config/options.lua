@@ -10,3 +10,5 @@ vim.g.lazyvim_python_ruff = "ruff"
 vim.opt.colorcolumn = "+0"
 
 vim.o.exrc = true
+
+vim.g.lazyvim_lua_lsp = "emmylua_ls"
